@@ -1,0 +1,7 @@
+services:
+  voice-attribute-service:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - LOG_LEVEL=INFO
